@@ -1,1 +1,8 @@
-
+{
+  "target": "+919876543210",
+  "count": 200,
+  "interval": 1.5,
+  "threads": 8,
+  "timeout": 12,
+  "apis": "all"
+}
